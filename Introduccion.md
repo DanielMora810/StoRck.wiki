@@ -15,6 +15,10 @@ El proyecto se llevara a acabo en equipo de 3 personas cada uno con su modulo as
 
 Desarrollar un sistema de gestión integral para el supermercado Storck, que permita optimizar el control de inventario, ventas y procesos administrativos mediante la automatización, asegurando mayor eficiencia operativa, reducción de errores y una toma de decisiones más precisa.
 
+### CONCLUSION
+
+El Proyecto Storck permitió definir y desarrollar un sistema funcional para optimizar el inventario y las operaciones del supermercado. Mediante metodologías ágiles, trabajo colaborativo y buenas prácticas de programación, se logró construir una solución clara, eficiente y ajustada a los requisitos identificados. Este proyecto fortalece las competencias del equipo y proporciona una base sólida para futuras mejoras y ampliaciones del sistema.
+
 
 
 
